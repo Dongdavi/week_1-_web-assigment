@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Accessible HTML5 Demo — Semantic & SEO Basics</title>
+  <meta name="description" content="A short demo page showing semantic HTML5 structure, accessibility landmarks, and beginner SEO best practices.">
+  <link rel="canonical" href="https://your-site.example/index.html">
+  <meta name="robots" content="index,follow">
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a href="#maincontent">Skip to main content</a>
+
+  <header role="banner">
+    <h1>Accessible HTML5 Demo</h1>
+    <p>Semantic HTML, accessibility-friendly landmarks, and simple SEO.</p>
+
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="#home" aria-current="page">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="maincontent" role="main">
+    <article id="home" aria-labelledby="home-heading">
+      <h2 id="home-heading">Welcome</h2>
+      <p>This page demonstrates proper use of semantic elements so people and search engines can read the structure easily.</p>
+      <p>Published: <time datetime="2025-08-30">August 30, 2025</time></p>
+    </article>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About this page</h2>
+      <p>We use landmarks (header, nav, main, article, section, aside, footer), descriptive headings, and alt text to improve accessibility and SEO.</p>
+
+      <figure>
+        <img src="https://via.placeholder.com/480x240" alt="Diagram showing HTML sections: header, nav, main, aside, footer">
+        <figcaption>Figure — Example layout with semantic regions.</figcaption>
+      </figure>
+    </section>
+
+    <section id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Services</h2>
+
+      <article aria-labelledby="s1">
+        <h3 id="s1">Content Strategy</h3>
+        <p>We write clear headings and short paragraphs to help readers and crawlers.</p>
+      </article>
+
+      <article aria-labelledby="s2">
+        <h3 id="s2">Accessibility Review</h3>
+        <p>Checks for keyboard navigation, semantic markup, and descriptive link text.</p>
+      </article>
+    </section>
+
+    <aside aria-labelledby="notes-heading">
+      <h3 id="notes-heading">Quick tips</h3>
+      <ul>
+        <li>Keep heading order logical: H1 → H2 → H3.</li>
+        <li>Use descriptive link text (no "click here").</li>
+        <li>Always add meaningful <code>alt</code> for images.</li>
+      </ul>
+    </aside>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+      <address>
+        Demo Org<br>
+        123 Example Lane<br>
+        <a href="tel:+1234567890">+1 (234) 567-890</a>
+      </address>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 Demo Org. All rights reserved.</p>
+    <nav aria-label="Footer links">
+      <ul>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#terms">Terms</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
